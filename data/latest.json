@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T16:30:42+0000",
+  "updated": "2026-11-30T17:00:44+0000",
   "races": [
     {
       "time": "12:00",
@@ -1504,11 +1504,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 8,
+          "res": "LOSE",
+          "stake": 0.03,
+          "profit": -0.03,
+          "bank": 2.59
         },
         {
           "rank": 2,
@@ -1562,11 +1562,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 9,
+          "res": "LOSE",
+          "stake": 0.03,
+          "profit": -0.03,
+          "bank": 2.59
         }
       ]
     },
@@ -1602,11 +1602,11 @@
             "trnc": null,
             "cjkc": 22.0
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.03,
+          "profit": 0.14,
+          "bank": 2.7
         },
         {
           "rank": 2,
@@ -1631,11 +1631,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.03,
+          "profit": -0.0,
+          "bank": 2.7
         },
         {
           "rank": 3,
@@ -1660,11 +1660,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 9,
+          "res": "LOSE",
+          "stake": 0.03,
+          "profit": -0.03,
+          "bank": 2.7
         }
       ]
     },
@@ -2554,21 +2554,21 @@
   "score": {
     "picks": 78,
     "races": 26,
-    "settled": 23,
-    "won": 5,
-    "placed": 7,
-    "lost": 11,
+    "settled": 28,
+    "won": 6,
+    "placed": 8,
+    "lost": 14,
     "nr": 24,
-    "pending": 31
+    "pending": 26
   },
-  "staked": 0.69,
-  "returned": 0.59,
-  "profit": -0.1,
+  "staked": 0.84,
+  "returned": 0.79,
+  "profit": -0.05,
   "bank": {
     "start": 2.75,
-    "end": 2.65,
+    "end": 2.7,
     "next_stake": 0.03,
     "season_start": 10.0,
-    "season_end": 2.65
+    "season_end": 2.7
   }
 }
