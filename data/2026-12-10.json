@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T19:31:12+0000",
+  "updated": "2026-12-10T20:01:18+0000",
   "races": [
     {
       "time": "11:55",
@@ -1700,11 +1700,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": 1.01
         },
         {
           "rank": 2,
@@ -1729,11 +1729,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.01,
+          "profit": 0.01,
+          "bank": 1.01
         },
         {
           "rank": 3,
@@ -1758,11 +1758,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.01,
+          "profit": -0.0,
+          "bank": 1.01
         }
       ]
     },
@@ -1966,15 +1966,15 @@
   "score": {
     "picks": 60,
     "races": 20,
-    "settled": 51,
-    "won": 9,
-    "placed": 13,
-    "lost": 29,
+    "settled": 54,
+    "won": 10,
+    "placed": 14,
+    "lost": 30,
     "nr": 0,
-    "pending": 9
+    "pending": 6
   },
-  "staked": 0.51,
-  "returned": 0.45,
+  "staked": 0.54,
+  "returned": 0.48,
   "profit": -0.06,
   "bank": {
     "start": 1.07,
