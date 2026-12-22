@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T13:00:26+0000",
+  "updated": "2026-12-22T13:30:25+0000",
   "races": [
     {
       "time": "13:30",
@@ -162,7 +162,7 @@
             "cjkc": null
           },
           "pos": 0,
-          "res": null,
+          "res": "NR",
           "stake": null,
           "profit": null,
           "bank": null
@@ -1382,8 +1382,8 @@
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "nr": 1,
-    "pending": 41
+    "nr": 2,
+    "pending": 40
   },
   "staked": 0,
   "returned": 0,
