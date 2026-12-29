@@ -1,14 +1,14 @@
 {
   "season": {
-    "picks": 5340,
-    "races": 1780,
-    "days": 185,
+    "picks": 5421,
+    "races": 1807,
+    "days": 186,
     "settled": 5027,
     "won": 880,
     "placed": 1349,
     "lost": 2798,
     "nr": 301,
-    "pending": 12,
+    "pending": 93,
     "staked": 396.73,
     "returned": 386.01,
     "profit": -10.72,
@@ -35,5 +35,5 @@
     "profit": 12.01,
     "picks": 21
   },
-  "updated": "2026-12-28T18:31:26+0000"
+  "updated": "2026-12-29T05:10:03+0000"
 }
