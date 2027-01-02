@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T15:30:46+0000",
+  "updated": "2027-01-02T16:00:47+0000",
   "races": [
     {
       "time": "11:35",
@@ -2484,11 +2484,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.01,
+          "profit": 0.03,
+          "bank": -1.11
         },
         {
           "rank": 2,
@@ -2513,11 +2513,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": -1.11
         },
         {
           "rank": 3,
@@ -2542,11 +2542,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.01,
+          "profit": 0.01,
+          "bank": -1.11
         }
       ]
     },
@@ -2583,10 +2583,10 @@
             "cjkc": null
           },
           "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": -1.14
         },
         {
           "rank": 2,
@@ -2611,11 +2611,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": -1.14
         },
         {
           "rank": 3,
@@ -2640,11 +2640,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 8,
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": -1.14
         }
       ]
     },
@@ -2680,11 +2680,11 @@
             "trnc": 31.0,
             "cjkc": 29.0
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.01,
+          "profit": -0.0,
+          "bank": -1.15
         },
         {
           "rank": 2,
@@ -2738,11 +2738,11 @@
             "trnc": null,
             "cjkc": null
           },
-          "pos": 0,
-          "res": null,
-          "stake": null,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.01,
+          "profit": -0.01,
+          "bank": -1.15
         }
       ]
     },
@@ -3338,21 +3338,21 @@
   "score": {
     "picks": 102,
     "races": 34,
-    "settled": 54,
-    "won": 9,
-    "placed": 12,
-    "lost": 33,
+    "settled": 62,
+    "won": 10,
+    "placed": 14,
+    "lost": 38,
     "nr": 22,
-    "pending": 26
+    "pending": 18
   },
-  "staked": 0.54,
-  "returned": 0.36,
-  "profit": -0.18,
+  "staked": 0.62,
+  "returned": 0.43,
+  "profit": -0.19,
   "bank": {
     "start": -0.96,
-    "end": -1.14,
+    "end": -1.15,
     "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": -1.14
+    "season_end": -1.15
   }
 }
